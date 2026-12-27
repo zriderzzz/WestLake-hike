@@ -1,19 +1,6 @@
 [
   {
     "id": 1,
-    "date": "2026-11-29",
-    "title": "西湖小猪线 - Reverse",
-    "file": "tracks/11-29西湖小主线.gpx",
-    "visible": true,
-    "points": 2316,
-    "distance": 13363.6,
-    "ascent": 615.0,
-    "descent": 605.0,
-    "min_elevation": 13.0,
-    "max_elevation": 212.0
-  },
-  {
-    "id": 2,
     "date": "2026-01-24",
     "title": "西湖群山徒步 11",
     "file": "tracks/2026-01-24-11.gpx",
@@ -26,7 +13,7 @@
     "max_elevation": 313.0
   },
   {
-    "id": 3,
+    "id": 2,
     "date": "2026-01-31",
     "title": "西湖群山徒步 12",
     "file": "tracks/2026-01-31-12.gpx",
@@ -39,7 +26,7 @@
     "max_elevation": 314.0
   },
   {
-    "id": 4,
+    "id": 3,
     "date": "2026-02-07",
     "title": "西湖群山徒步 13",
     "file": "tracks/2026-02-07-13.gpx",
@@ -52,7 +39,7 @@
     "max_elevation": 369.0
   },
   {
-    "id": 5,
+    "id": 4,
     "date": "2026-02-08",
     "title": "宝石山 银泰",
     "file": "tracks/2026-02-08 宝石山-银泰.gpx",
@@ -65,7 +52,7 @@
     "max_elevation": 88.0
   },
   {
-    "id": 6,
+    "id": 5,
     "date": "2026-02-12",
     "title": "梅家坞-十里琅珰-龙井",
     "file": "tracks/2026-02-12-14.gpx",
@@ -78,7 +65,7 @@
     "max_elevation": 333.0
   },
   {
-    "id": 7,
+    "id": 6,
     "date": "2026-03-01",
     "title": "西湖群山徒步 01",
     "file": "tracks/2026-03-01-01.gpx",
@@ -91,7 +78,7 @@
     "max_elevation": 307.0
   },
   {
-    "id": 8,
+    "id": 7,
     "date": "2026-03-14",
     "title": "西湖群山徒步 02",
     "file": "tracks/2026-03-14-02.gpx",
@@ -104,7 +91,7 @@
     "max_elevation": 358.0
   },
   {
-    "id": 9,
+    "id": 8,
     "date": "2026-04-11",
     "title": "西湖群山徒步 03",
     "file": "tracks/2026-04-11-03.gpx",
@@ -117,7 +104,7 @@
     "max_elevation": 194.0
   },
   {
-    "id": 10,
+    "id": 9,
     "date": "2026-04-18",
     "title": "西湖群山徒步 04",
     "file": "tracks/2026-04-18-04.gpx",
@@ -130,7 +117,7 @@
     "max_elevation": 252.0
   },
   {
-    "id": 11,
+    "id": 10,
     "date": "2026-04-26",
     "title": "西湖群山徒步 05",
     "file": "tracks/2026-04-26-05.gpx",
@@ -143,7 +130,7 @@
     "max_elevation": 300.0
   },
   {
-    "id": 12,
+    "id": 11,
     "date": "2026-05-01",
     "title": "西湖群山徒步 06",
     "file": "tracks/2026-05-01-06.gpx",
@@ -156,7 +143,7 @@
     "max_elevation": 414.0
   },
   {
-    "id": 13,
+    "id": 12,
     "date": "2026-05-05",
     "title": "西湖群山徒步 07",
     "file": "tracks/2026-05-05-07.gpx",
@@ -169,7 +156,7 @@
     "max_elevation": 264.0
   },
   {
-    "id": 14,
+    "id": 13,
     "date": "2026-05-10",
     "title": "西湖群山徒步 08",
     "file": "tracks/2026-05-10-08.gpx",
@@ -182,7 +169,7 @@
     "max_elevation": 348.0
   },
   {
-    "id": 15,
+    "id": 14,
     "date": "2026-05-23",
     "title": "西湖群山徒步 09",
     "file": "tracks/2026-05-23-09.gpx",
@@ -195,7 +182,7 @@
     "max_elevation": 337.0
   },
   {
-    "id": 16,
+    "id": 15,
     "date": "2026-06-06",
     "title": "十里龙脊",
     "file": "tracks/2026-06-06-十里龙脊.gpx",
@@ -208,7 +195,7 @@
     "max_elevation": 358.0
   },
   {
-    "id": 17,
+    "id": 16,
     "date": "2026-10-25",
     "title": "宝石山",
     "file": "tracks/2026-10-25 宝石山.gpx",
@@ -221,7 +208,7 @@
     "max_elevation": 121.0
   },
   {
-    "id": 18,
+    "id": 17,
     "date": "2026-11-15",
     "title": "龙门山",
     "file": "tracks/2026-11-15 龙门山.gpx",
@@ -232,6 +219,19 @@
     "descent": 311.0,
     "min_elevation": 72.0,
     "max_elevation": 353.0
+  },
+  {
+    "id": 18,
+    "date": "2026-11-29",
+    "title": "西湖小猪线 - Reverse",
+    "file": "tracks/2026-11-29西湖小猪线.gpx",
+    "visible": true,
+    "points": 2316,
+    "distance": 13363.6,
+    "ascent": 615.0,
+    "descent": 605.0,
+    "min_elevation": 13.0,
+    "max_elevation": 212.0
   },
   {
     "id": 19,
