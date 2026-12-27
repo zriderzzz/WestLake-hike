@@ -235,6 +235,19 @@
   },
   {
     "id": 19,
+    "date": "2026-12-20",
+    "title": "老和山 佛学院",
+    "file": "tracks/2026-12-20老和山-佛学院.gpx",
+    "visible": true,
+    "points": 1593,
+    "distance": 8981.6,
+    "ascent": 648.0,
+    "descent": 596.0,
+    "min_elevation": 1.0,
+    "max_elevation": 366.0
+  },
+  {
+    "id": 20,
     "date": "2026-06-20",
     "title": "之江校区 三台山路",
     "file": "tracks/2026-6-20 之江校区-三台山路.gpx",
